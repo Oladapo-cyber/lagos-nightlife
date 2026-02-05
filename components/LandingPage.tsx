@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowRight, QrCode, MapPin, Instagram, Phone, Wine, Music, Star, Clock, Disc, Sparkles, Shirt } from 'lucide-react';
 import djSpinall from "../assets/DJ spinall.jpg";
-import djCuppy from '../assets/DJ-Cuppy.jpg';
-import folaPhoto from '../assets/Fola-photo.webp';
+import djCuppy from '../assets/DJ Cuppy.jpg';
+import folaPhoto from '../assets/Fola photo.webp';
 
 interface LandingPageProps {
   onEnterMenu: (tableNum?: string) => void;

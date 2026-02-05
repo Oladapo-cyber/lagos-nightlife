@@ -6,7 +6,7 @@ import tipsyMartini from './assets/Tipsy Martini.webp';
 import lagosGold from './assets/Lagos Gold.webp';
 import hennessyVsop from './assets/Hennessy VSOP.jpg';
 import donJulio from './assets/DonJulio-1942.webp';
-import suffleFries from './assets/truffle fries.jpg';
+import truffleFries from './assets/truffle fries.jpg';
 import suyaSliders from './assets/Suya sliders.webp';
 import pepperCalamari from './assets/Peppered Calamari.jpg';
 import classicShisha from './assets/Classic Shisha.jpg';
@@ -64,7 +64,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: 'Hand-cut fries, parmesan, white truffle oil.',
     price: 12000,
     category: 'food',
-    image: suffleFries
+    image: truffleFries
   },
   {
     id: 'f2',
