@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lagos NightLife</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              tipsy: {
+                lime: '#CCFF00', // Electric Lime / Neon Green
+                glow: '#AAFF00',
+                dark: '#050A07', // Deep Forest / Off-Black
+                card: '#0F1411', // Slightly lighter for cards
+                dim: '#1A241F',
+              },
+              violet: {
+                deep: '#240046',
+                accent: '#7B2CBF',
+              },
+              mint: {
+                50: '#F0FFF4',
+                100: '#D1FAE5',
+              }
+            },
+            fontFamily: {
+              display: ['"Montserrat"', 'sans-serif'],
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.8s ease-out',
+              'slide-up': 'slideUp 0.5s ease-out',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 6s ease-in-out infinite',
+              'neon-pulse': 'neonPulse 2s infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              slideUp: {
+                '0%': { transform: 'translateY(100%)' },
+                '100%': { transform: 'translateY(0)' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              neonPulse: {
+                '0%, 100%': { boxShadow: '0 0 10px #CCFF00, 0 0 20px #CCFF00' },
+                '50%': { boxShadow: '0 0 20px #CCFF00, 0 0 30px #CCFF00' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #050A07;
+        color: #FAF9F6;
+      }
+      /* Custom Scrollbar for Webkit */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #050A07; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1A241F; 
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #CCFF00; 
+      }
+      
+      .glass-panel {
+        background: rgba(20, 30, 25, 0.4);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(204, 255, 0, 0.1);
+      }
+      
+      /* Tribal/Geometric Pattern */
+      .tribal-pattern {
+        background-color: #050A07;
+        background-image: radial-gradient(#1A241F 1px, transparent 1px), radial-gradient(#1A241F 1px, transparent 1px);
+        background-size: 20px 20px;
+        background-position: 0 0, 10px 10px;
+      }
+      
+      .neon-text {
+        text-shadow: 0 0 10px rgba(204, 255, 0, 0.3);
+      }
+      
+      .neon-button {
+        box-shadow: 0 0 15px rgba(204, 255, 0, 0.3);
+      }
+      
+      .neon-border {
+        box-shadow: 0 0 10px rgba(204, 255, 0, 0.2);
+      }
+    </style>
+    <link rel="stylesheet" href="/index.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

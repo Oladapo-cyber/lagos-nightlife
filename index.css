@@ -1,0 +1,11 @@
+/* Lagos NightLife - Global Styles */
+/* Additional custom styles can be added here */
+
+/* Hide scrollbar for category scrollers */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
